@@ -34,3 +34,9 @@ By extracting TZM website internal links and putting them in.
 
 Internal links extractor:  
 https://github.com/Kalyan7755/Extract-All-Website-Links-in-Python
+
+```
+git clone https://github.com/Kalyan7755/Extract-All-Website-Links-in-Python
+cd Extract-All-Website-Links-in-Python
+python All_links_extractor.py 
+```
