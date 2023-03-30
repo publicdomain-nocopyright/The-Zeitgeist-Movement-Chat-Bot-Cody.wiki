@@ -25,3 +25,12 @@ You must replace links as hyperlinks.
 ![image](https://user-images.githubusercontent.com/21064622/227334455-868e8154-a7db-4bcf-8112-4fa9eaa622b7.png)
 
 ![image](https://user-images.githubusercontent.com/21064622/227334757-ac1fcdb9-90d3-4418-85c8-38ce51463a37.png)
+
+
+### Websites crawling 
+Only premium cody allows to crawl websites. 
+However some webpages have been added manually.  
+By extracting TZM website internal links and putting them in.
+
+Internal links extractor:  
+https://github.com/Kalyan7755/Extract-All-Website-Links-in-Python
